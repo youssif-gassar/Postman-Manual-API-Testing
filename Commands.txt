@@ -1,0 +1,10 @@
+newman run "BookingSystem ITI.postman_collection.json" -e TestBooking.postman_environment.json
+
+
+ إضافة تقرير مفصل (HTML Reporter)
+أفضل طريقة لتحسين تجربة التشغيل هي توليد تقرير (Report) تفصيلي بصيغة HTML. هذا التقرير سيعرض نتائج كل طلب (Request) وحالة الاختبارات المارة والفاشلة بشكل مرئي ومنظم بدلاً من مجرد إخراج النص في سطر الأوامر.
+
+
+
+
+newman run "BookingSystem ITI.postman_collection.json" -e TestBooking.postman_environment.json -r html,cli
